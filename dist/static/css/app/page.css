@@ -1,0 +1,439 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/styles/Hero.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************/
+.Hero_hero__Z352h {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 6vw 4rem;
+  overflow: hidden;
+  background: radial-gradient(circle at top left, rgba(0, 102, 204, 0.2), transparent 45%),
+    radial-gradient(circle at bottom right, rgba(0, 68, 153, 0.2), transparent 35%),
+    linear-gradient(120deg, #000000, #0c0c0f, #1a1a1a);
+}
+
+.Hero_backdrop__KzRQ1 {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(135deg, rgba(0, 102, 204, 0.08) 0%, transparent 40%),
+    linear-gradient(300deg, rgba(0, 68, 153, 0.12) 0%, transparent 40%);
+  z-index: 1;
+}
+
+.Hero_content__13v4I {
+  position: relative;
+  z-index: 2;
+  max-width: 980px;
+  color: #f2f4f8;
+}
+
+.Hero_kicker__4LJno {
+  text-transform: uppercase;
+  letter-spacing: 0.4rem;
+  font-size: 0.75rem;
+  color: rgba(0, 102, 204, 0.8);
+  margin-bottom: 1.2rem;
+}
+
+.Hero_title__z13RG {
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+
+.Hero_subtitle__7O79Z {
+  font-size: clamp(1rem, 2.2vw, 1.4rem);
+  color: rgba(242, 244, 248, 0.82);
+  max-width: 680px;
+}
+
+.Hero_typewriter__y_vBQ {
+  margin-top: 1.8rem;
+  font-size: 1.1rem;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  color: #6fb5ff;
+  min-height: 1.6rem;
+}
+
+.Hero_cursor__DMJZG {
+  width: 2px;
+  height: 1.4rem;
+  background: #6fb5ff;
+  animation: Hero_blink__jq8ah 1s step-start infinite;
+}
+
+.Hero_actions__rbqgZ {
+  margin-top: 2.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.Hero_primaryButton__GLYX6,
+.Hero_secondaryButton__F97fs {
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.Hero_primaryButton__GLYX6 {
+  background: linear-gradient(135deg, #0066cc, #004499);
+  color: #fff;
+  box-shadow: 0 12px 32px rgba(0, 102, 204, 0.4);
+}
+
+.Hero_secondaryButton__F97fs {
+  background: rgba(0, 0, 0, 0.4);
+  color: #f2f4f8;
+}
+
+.Hero_primaryButton__GLYX6:hover,
+.Hero_secondaryButton__F97fs:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(0, 102, 204, 0.28);
+}
+
+@keyframes Hero_blink__jq8ah {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/styles/TechCarousel.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+.TechCarousel_section__j4Q_R {
+  padding: 4rem 6vw;
+  background: #0a0a0d;
+  color: #f2f4f8;
+  overflow: hidden;
+}
+
+.TechCarousel_header__Qw5Nv {
+  max-width: 760px;
+  margin-bottom: 2rem;
+}
+
+.TechCarousel_header__Qw5Nv h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.8rem;
+}
+
+.TechCarousel_header__Qw5Nv p {
+  color: rgba(242, 244, 248, 0.7);
+}
+
+.TechCarousel_track__sVJ1N {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  overflow: hidden;
+  padding: 1rem 0;
+}
+
+.TechCarousel_scroller__220by {
+  display: flex;
+  gap: 2.4rem;
+  animation: TechCarousel_scroll__naJwe 18s linear infinite;
+}
+
+.TechCarousel_item__vZIot {
+  min-width: 160px;
+  padding: 1rem 1.6rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(145deg, rgba(0, 102, 204, 0.12), rgba(0, 0, 0, 0.4));
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  box-shadow: inset 0 0 24px rgba(0, 102, 204, 0.15);
+}
+
+.TechCarousel_icon__WQjXv {
+  width: 28px;
+  height: 28px;
+  color: #6fb5ff;
+}
+
+.TechCarousel_icon__WQjXv svg {
+  width: 100%;
+  height: 100%;
+}
+
+@keyframes TechCarousel_scroll__naJwe {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/styles/ProjectsSection.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.ProjectsSection_section__T9i2b {
+  padding: 5rem 6vw;
+  background: #050506;
+  color: #f2f4f8;
+}
+
+.ProjectsSection_header__V5esz {
+  max-width: 720px;
+  margin-bottom: 2.5rem;
+}
+
+.ProjectsSection_header__V5esz h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.8rem;
+}
+
+.ProjectsSection_header__V5esz p {
+  color: rgba(242, 244, 248, 0.7);
+}
+
+.ProjectsSection_grid__cAeae {
+  display: grid;
+  grid-gap: 2rem;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+.ProjectsSection_card__1SSJH {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #111;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.ProjectsSection_card__1SSJH:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  border-color: rgba(0, 102, 204, 0.5);
+}
+
+.ProjectsSection_imageWrapper__8Vs_T {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+}
+
+.ProjectsSection_image__6t7xv {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.ProjectsSection_card__1SSJH:hover .ProjectsSection_image__6t7xv {
+  transform: scale(1.05);
+}
+
+.ProjectsSection_overlay__k9_cB {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.8) 100%);
+  opacity: 0.6;
+}
+
+.ProjectsSection_content__AQHPs {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.ProjectsSection_content__AQHPs h3 {
+  margin-bottom: 0.6rem;
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+.ProjectsSection_content__AQHPs p {
+  color: rgba(242, 244, 248, 0.7);
+  line-height: 1.5;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.ProjectsSection_visits__FSMMx {
+  margin-top: auto;
+  padding: 0 1.5rem 1.5rem;
+  font-weight: 600;
+  color: #0066CC;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ProjectsSection_visits__FSMMx::before {
+  content: '●';
+  font-size: 0.8rem;
+}
+
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/styles/ToolsSection.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+.ToolsSection_section__2nefh {
+  padding: 5rem 6vw;
+  background: #0b0b10;
+  color: #f2f4f8;
+}
+
+.ToolsSection_header__DCK8l {
+  max-width: 720px;
+  margin-bottom: 2.5rem;
+}
+
+.ToolsSection_header__DCK8l h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.8rem;
+}
+
+.ToolsSection_header__DCK8l p {
+  color: rgba(242, 244, 248, 0.7);
+}
+
+.ToolsSection_grid__8hfw3 {
+  display: grid;
+  grid-gap: 1.4rem;
+  gap: 1.4rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.ToolsSection_card__A_d6q {
+  padding: 1.4rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  background: rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ToolsSection_card__A_d6q:hover {
+  transform: translateY(-6px);
+  border-color: rgba(0, 102, 204, 0.6);
+  box-shadow: 0 16px 28px rgba(0, 102, 204, 0.2);
+}
+
+.ToolsSection_card__A_d6q span {
+  font-size: 0.75rem;
+  color: rgba(242, 244, 248, 0.55);
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+}
+
+.ToolsSection_icon__GsiyB {
+  width: 40px;
+  height: 40px;
+  color: #6fb5ff;
+}
+
+.ToolsSection_icon__GsiyB svg {
+  width: 100%;
+  height: 100%;
+}
+
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[5].use[3]!./src/styles/LanguagesSection.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.LanguagesSection_section__lREIQ {
+  padding: 5rem 6vw 6rem;
+  background: #050508;
+  color: #f2f4f8;
+}
+
+.LanguagesSection_header__17EuY {
+  max-width: 720px;
+  margin-bottom: 2.5rem;
+}
+
+.LanguagesSection_header__17EuY h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.8rem;
+}
+
+.LanguagesSection_header__17EuY p {
+  color: rgba(242, 244, 248, 0.7);
+}
+
+.LanguagesSection_list__vL_4r {
+  display: grid;
+  grid-gap: 1.6rem;
+  gap: 1.6rem;
+}
+
+.LanguagesSection_item__BXjup {
+  padding: 1.4rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(145deg, rgba(0, 102, 204, 0.12), rgba(0, 0, 0, 0.45));
+}
+
+.LanguagesSection_label__PhbPp {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.LanguagesSection_label__PhbPp strong {
+  margin-left: auto;
+  color: #6fb5ff;
+}
+
+.LanguagesSection_icon__Xo6gE {
+  width: 36px;
+  height: 36px;
+  color: #6fb5ff;
+}
+
+.LanguagesSection_icon__Xo6gE svg {
+  width: 100%;
+  height: 100%;
+}
+
+.LanguagesSection_progress__U5a2U {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.LanguagesSection_bar__WiYJu {
+  height: 100%;
+  background: linear-gradient(90deg, #0066cc, #6fb5ff);
+  border-radius: inherit;
+}
+

@@ -1,0 +1,109 @@
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 6vw 4rem;
+  overflow: hidden;
+  background: radial-gradient(circle at top left, rgba(0, 102, 204, 0.2), transparent 45%),
+    radial-gradient(circle at bottom right, rgba(0, 68, 153, 0.2), transparent 35%),
+    linear-gradient(120deg, #000000, #0c0c0f, #1a1a1a);
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(135deg, rgba(0, 102, 204, 0.08) 0%, transparent 40%),
+    linear-gradient(300deg, rgba(0, 68, 153, 0.12) 0%, transparent 40%);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 980px;
+  color: #f2f4f8;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.4rem;
+  font-size: 0.75rem;
+  color: rgba(0, 102, 204, 0.8);
+  margin-bottom: 1.2rem;
+}
+
+.title {
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: clamp(1rem, 2.2vw, 1.4rem);
+  color: rgba(242, 244, 248, 0.82);
+  max-width: 680px;
+}
+
+.typewriter {
+  margin-top: 1.8rem;
+  font-size: 1.1rem;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  color: #6fb5ff;
+  min-height: 1.6rem;
+}
+
+.cursor {
+  width: 2px;
+  height: 1.4rem;
+  background: #6fb5ff;
+  animation: blink 1s step-start infinite;
+}
+
+.actions {
+  margin-top: 2.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, #0066cc, #004499);
+  color: #fff;
+  box-shadow: 0 12px 32px rgba(0, 102, 204, 0.4);
+}
+
+.secondaryButton {
+  background: rgba(0, 0, 0, 0.4);
+  color: #f2f4f8;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px rgba(0, 102, 204, 0.28);
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
